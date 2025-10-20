@@ -1,0 +1,123 @@
+/* Configurações Globais e de Fundo */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* Fundo cinza claro */
+    color: #333; /* Cor do texto principal */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #007bff; /* Azul primário */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: flex;
+    /* Permite que as seções se ajustem em linhas ou colunas */
+    flex-wrap: wrap; 
+    gap: 20px; /* Espaçamento entre os bimestres */
+}
+
+/* Estilo para cada Bimestre e Resumo Anual */
+.bimestre, .resumo-anual {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    /* Cada bimestre ocupa metade da largura (em telas grandes) */
+    flex: 1 1 calc(50% - 20px); 
+    min-width: 300px; /* Garante que não fiquem muito estreitos */
+}
+
+.resumo-anual {
+    /* Faz o resumo ocupar a largura total no final */
+    flex: 1 1 100%; 
+    background-color: #e9ecef; /* Fundo para destaque */
+    border: 1px solid #ced4da;
+}
+
+h2 {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Campos de Input */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.nota-input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    box-sizing: border-box; /* Garante que padding não aumente a largura total */
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.nota-input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Estilos de Resultados */
+.resultado p {
+    font-size: 1.1em;
+    margin: 8px 0;
+    font-weight: bold;
+}
+
+.media-valor {
+    color: #007bff; /* Cor padrão para o valor da média */
+}
+
+/* Cores Dinâmicas de Status (serão aplicadas pelo JavaScript) */
+
+/* Status: Aprovado */
+.aprovado {
+    color: #28a745; /* Verde */
+    font-weight: bold;
+}
+
+/* Status: Reprovado */
+.reprovado {
+    color: #dc3545; /* Vermelho */
+    font-weight: bold;
+}
+
+/* Status: Recuperação (ou em Exame Final) */
+.recuperacao {
+    color: #ffc107; /* Amarelo/Laranja */
+    font-weight: bold;
+}
+
+/* Status: Aguardando */
+.status-bimestre {
+    color: #6c757d; /* Cinza */
+}
+
+/* Resumo Anual - Destaque para o Status Final */
+.status-final {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Responsividade para telas menores (smartphones) */
+@media (max-width: 768px) {
+    .bimestre {
+        /* Em telas menores, cada bimestre ocupa a largura total */
+        flex: 1 1 100%; 
+    }
+}

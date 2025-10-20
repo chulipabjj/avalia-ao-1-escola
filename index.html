@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Média Escolar Anual</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header>
+        <h1>Organizador de Notas Anuais</h1>
+        <p>Insira as notas mensais para calcular as médias bimestrais.</p>
+    </header>
+
+    <main class="container">
+        <section class="bimestre" id="bimestre-1">
+            <h2>1º Bimestre</h2>
+            <div class="input-group">
+                <label for="n1-b1">Nota Mensal 1 (N1):</label>
+                <input type="number" id="n1-b1" class="nota-input" min="0" max="10" step="0.01">
+            </div>
+            <div class="input-group">
+                <label for="n2-b1">Nota Mensal 2 (N2):</label>
+                <input type="number" id="n2-b1" class="nota-input" min="0" max="10" step="0.01">
+            </div>
+            
+            <div class="resultado">
+                <p>Média Bimestral: <span id="media-b1" class="media-valor">0.00</span></p>
+                <p>Status: <span id="status-b1" class="status-bimestre">Aguardando...</span></p>
+            </div>
+        </section>
+
+        <section class="bimestre" id="bimestre-2">
+            <h2>2º Bimestre</h2>
+            <div class="input-group">
+                <label for="n1-b2">Nota Mensal 1 (N1):</label>
+                <input type="number" id="n1-b2" class="nota-input" min="0" max="10" step="0.01">
+            </div>
+            <div class="input-group">
+                <label for="n2-b2">Nota Mensal 2 (N2):</label>
+                <input type="number" id="n2-b2" class="nota-input" min="0" max="10" step="0.01">
+            </div>
+            
+            <div class="resultado">
+                <p>Média Bimestral: <span id="media-b2" class="media-valor">0.00</span></p>
+                <p>Status: <span id="status-b2" class="status-bimestre">Aguardando...</span></p>
+            </div>
+        </section>
+
+        <section class="bimestre" id="bimestre-3">
+            <h2>3º Bimestre</h2>
+            <div class="input-group">
+                <label for="n1-b3">Nota Mensal 1 (N1):</label>
+                <input type="number" id="n1-b3" class="nota-input" min="0" max="10" step="0.01">
+            </div>
+            <div class="input-group">
+                <label for="n2-b3">Nota Mensal 2 (N2):</label>
+                <input type="number" id="n2-b3" class="nota-input" min="0" max="10" step="0.01">
+            </div>
+            
+            <div class="resultado">
+                <p>Média Bimestral: <span id="media-b3" class="media-valor">0.00</span></p>
+                <p>Status: <span id="status-b3" class="status-bimestre">Aguardando...</span></p>
+            </div>
+        </section>
+
+        <section class="bimestre" id="bimestre-4">
+            <h2>4º Bimestre</h2>
+            <div class="input-group">
+                <label for="n1-b4">Nota Mensal 1 (N1):</label>
+                <input type="number" id="n1-b4" class="nota-input" min="0" max="10" step="0.01">
+            </div>
+            <div class="input-group">
+                <label for="n2-b4">Nota Mensal 2 (N2):</label>
+                <input type="number" id="n2-b4" class="nota-input" min="0" max="10" step="0.01">
+            </div>
+            
+            <div class="resultado">
+                <p>Média Bimestral: <span id="media-b4" class="media-valor">0.00</span></p>
+                <p>Status: <span id="status-b4" class="status-bimestre">Aguardando...</span></p>
+            </div>
+        </section>
+
+        <section class="resumo-anual">
+            <h2>Resultado Anual</h2>
+            <div class="resultado-final">
+                <p>Média Anual Simples (B1+B2+B3+B4)/4: <span id="media-anual" class="media-valor">0.00</span></p>
+                <p>Situação Final: <span id="situacao-final" class="status-final">Aguardando dados...</span></p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
